@@ -1,0 +1,21 @@
+{
+  "source": "C:\\Projets\\AchillesUnity\\source\\checkpoints\\001_proportions_v04.blend",
+  "source_sha256_before": "0D69893378F5E66F1440306E0B1D95F09E698D5B84F3E5813566AA142D4047D4",
+  "source_sha256_after": "0D69893378F5E66F1440306E0B1D95F09E698D5B84F3E5813566AA142D4047D4",
+  "output": "C:\\Projets\\AchillesUnity\\source\\checkpoints\\001_proportions_v05.blend",
+  "output_sha256": "F7FD42CF653A2C9FB33D813DD78C5D5BB6B9495EDFF8362A333A93E387D78CF7",
+  "changes": {
+    "desired_head_height_m": 0.238,
+    "desired_deltoid_width_m": 0.6,
+    "desired_waist_width_m": 0.315,
+    "desired_neck_circumference_m": 0.417,
+    "thigh_volume_factor": 0.95,
+    "pelvis_tilt_degrees": 4.0
+  },
+  "preserved": {
+    "body_height_m": 1.8,
+    "wingspan_m": 1.8,
+    "crotch_landmark_m": 0.86,
+    "arm_skeleton_lengths": true
+  }
+}
