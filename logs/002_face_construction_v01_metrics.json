@@ -1,0 +1,55 @@
+{
+  "checkpoint": "002_face_construction_v01",
+  "source_checkpoint": "001_proportions_v05",
+  "source_sha256": "F7FD42CF653A2C9FB33D813DD78C5D5BB6B9495EDFF8362A333A93E387D78CF7",
+  "output_sha256": "FFD501A08DD59FA56A85CA98DAF5C4DD122EECA5660235E3A72B400F264E6BFB",
+  "stage": "formes primaires et secondaires",
+  "symmetry": "initiale stricte sur l'axe X",
+  "expression": "neutre",
+  "projection": "orthographique",
+  "camera_ortho_scale_m": 0.315,
+  "render_resolution_px": [
+    1000,
+    1000
+  ],
+  "measurements_m": {
+    "head_height": 0.23799991607666016,
+    "cranial_width_excluding_ears": 0.16399943828582764,
+    "total_width_including_ears": 0.17139999568462372,
+    "total_depth_including_nose": 0.20267320424318314,
+    "target_cranial_depth_excluding_nose": 0.196,
+    "target_bizygomatic_width": 0.158,
+    "target_jaw_width": 0.142,
+    "eye_center_distance": 0.066,
+    "target_intercanthal_distance": 0.036,
+    "target_mouth_width": 0.07,
+    "target_nose_vertical_length": 0.061,
+    "target_nose_projection_from_midface": 0.025,
+    "ear_height": 0.06500005722045898,
+    "eye_globe_diameter": 0.02540001831948757
+  },
+  "mesh_object_count": 43,
+  "triangle_count_scene_construction": 193162,
+  "face_vertex_groups": [
+    "Region_Jaw",
+    "Region_Mouth",
+    "Region_Orbit_L",
+    "Region_Orbit_R"
+  ],
+  "separate_eye_globes": [
+    "Eye_Globe_L",
+    "Eye_Globe_R"
+  ],
+  "rendered_views": [
+    "C:\\Projets\\AchillesUnity\\previews\\002_face_construction_v01_front.png",
+    "C:\\Projets\\AchillesUnity\\previews\\002_face_construction_v01_left_profile.png",
+    "C:\\Projets\\AchillesUnity\\previews\\002_face_construction_v01_left_three_quarter.png",
+    "C:\\Projets\\AchillesUnity\\previews\\002_face_construction_v01_right_three_quarter.png",
+    "C:\\Projets\\AchillesUnity\\previews\\002_face_construction_v01_jaw_inferior.png"
+  ],
+  "limitations": [
+    "La ressemblance reste provisoire faute de profil strict de 2003–2004.",
+    "La topologie du volume de construction n'est pas la retopologie finale d'animation.",
+    "Aucun détail tertiaire, cheveu, barbe, ride ou pore n'est présent."
+  ]
+}

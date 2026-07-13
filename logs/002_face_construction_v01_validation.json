@@ -1,0 +1,56 @@
+{
+  "blend_file": "C:\\Projets\\AchillesUnity\\source\\checkpoints\\002_face_construction_v01.blend",
+  "checkpoint": "002_face_construction_v01",
+  "source_checkpoint": "001_proportions_v05",
+  "required_objects_missing": [],
+  "head_bounds_m": {
+    "minimum": [
+      -0.08199971914291382,
+      -0.10383880138397217,
+      1.562000036239624
+    ],
+    "maximum": [
+      0.08199971914291382,
+      0.09883440285921097,
+      1.7999999523162842
+    ],
+    "dimensions": [
+      0.16399943828582764,
+      0.20267319679260254,
+      0.23799991607666016
+    ]
+  },
+  "head_symmetry_max_deviation_m": 1.1641532182693481e-10,
+  "mesh_object_count": 43,
+  "triangle_count_scene_construction": 193162,
+  "isolated_vertices": 0,
+  "degenerate_faces": 0,
+  "head_non_manifold_edges": 0,
+  "unapplied_transforms": [],
+  "active_modifiers": {
+    "Ear_L": [
+      "SUBSURF"
+    ],
+    "Ear_R": [
+      "SUBSURF"
+    ]
+  },
+  "materials": [
+    "MAT_Blockout_Body",
+    "MAT_Blockout_Ground",
+    "MAT_Blockout_Scale",
+    "MAT_Eye_Construction_Neutral",
+    "MAT_Face_Construction_Neutral",
+    "MAT_Mouth_Construction_Seam",
+    "MAT_Retopology_Guide"
+  ],
+  "actions": [],
+  "blocking_failures": [],
+  "status": "ok",
+  "scope": "Construction faciale, non destinée à l'export Unity.",
+  "notes": [
+    "Les guides de paupières sont des surfaces ouvertes masquées au rendu.",
+    "Les oreilles conservent un modificateur de subdivision de construction.",
+    "La retopologie faciale d'animation n'a pas commencé."
+  ]
+}
