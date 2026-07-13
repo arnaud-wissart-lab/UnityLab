@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "blend_file": "C:\\Projets\\AchillesUnity\\source\\checkpoints\\002_face_construction_v02.blend",
+  "blend_sha256": "0EFA16338AE8A6B4270863197BDBDFD9DB2ECB6FAA64385FAF2ACF33D8ACFA50",
+  "blender_version": "5.1.2",
+  "checkpoint": "002_face_construction_v02",
+  "source_hashes_unchanged": {
+    "001_proportions_v05.blend": "F7FD42CF653A2C9FB33D813DD78C5D5BB6B9495EDFF8362A333A93E387D78CF7",
+    "002_face_construction_v01.blend": "FFD501A08DD59FA56A85CA98DAF5C4DD122EECA5660235E3A72B400F264E6BFB"
+  },
+  "missing_objects": [],
+  "missing_collections": [],
+  "base_topology": {
+    "vertices": 13380,
+    "edges": 26756,
+    "faces": 13378,
+    "quads": 13378,
+    "triangles": 0,
+    "ngons": 0,
+    "triangles_after_triangulation": 26756,
+    "isolated_vertices": 0,
+    "degenerate_faces": 0,
+    "non_manifold_edges": 0,
+    "boundary_edges": 0
+  },
+  "subdivided_topology_render_level_2": {
+    "vertices": 214050,
+    "edges": 428096,
+    "faces": 214048,
+    "quads": 214048,
+    "triangles": 0,
+    "ngons": 0,
+    "triangles_after_triangulation": 428096,
+    "isolated_vertices": 0,
+    "degenerate_faces": 0,
+    "non_manifold_edges": 0,
+    "boundary_edges": 0
+  },
+  "poles": {
+    "valence_3": 164,
+    "valence_5": 156,
+    "valence_6_or_more": 0
+  },
+  "principal_pole_regions": [
+    "contours orbitaires",
+    "ailes du nez",
+    "commissures des lèvres",
+    "plans zygomatiques",
+    "implantation des oreilles"
+  ],
+  "symmetry_max_deviation_m": 3.6232926504453644e-05,
+  "measurements_m": {
+    "body_height": 1.7999996636899596,
+    "anatomical_wingspan": 1.799932102567241,
+    "head_height_estimate": 0.23744511604309082
+  },
+  "uv_layer_count": 1,
+  "shape_keys": [
+    "Basis",
+    "Achilles_PrimarySculpt_v02"
+  ],
+  "transforms_not_applied": [],
+  "unexpected_modifiers": [],
+  "private_reference_images_embedded": [],
+  "actions": [],
+  "licenses": {
+    "mpfb_code": "GPL-3.0-or-later",
+    "mpfb_assets": "CC0-1.0"
+  },
+  "blocking_failures": [],
+  "notes": [
+    "Les arêtes de bord correspondent aux ouvertures anatomiques natives de la base MPFB.",
+    "La subdivision reste non destructive et n’est pas destinée à l’export Unity à ce stade.",
+    "La ressemblance n’est pas déclarée validée sans profil strict 2003-2004."
+  ]
+}
