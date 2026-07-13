@@ -1,0 +1,17 @@
+# Fichiers de production 3D volumineux
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.fbx filter=lfs diff=lfs merge=lfs -text
+
+# Textures maîtres et formats de travail conservés dans le dossier dédié
+textures/*.png filter=lfs diff=lfs merge=lfs -text
+textures/**/*.png filter=lfs diff=lfs merge=lfs -text
+textures/*.tga filter=lfs diff=lfs merge=lfs -text
+textures/**/*.tga filter=lfs diff=lfs merge=lfs -text
+textures/*.tif filter=lfs diff=lfs merge=lfs -text
+textures/**/*.tif filter=lfs diff=lfs merge=lfs -text
+textures/*.tiff filter=lfs diff=lfs merge=lfs -text
+textures/**/*.tiff filter=lfs diff=lfs merge=lfs -text
+textures/*.exr filter=lfs diff=lfs merge=lfs -text
+textures/**/*.exr filter=lfs diff=lfs merge=lfs -text
+textures/*.psd filter=lfs diff=lfs merge=lfs -text
+textures/**/*.psd filter=lfs diff=lfs merge=lfs -text
