@@ -1,0 +1,21 @@
+{
+  "checkpoint": "001_proportions",
+  "height_m": 1.8,
+  "reference_pose": "T",
+  "mesh_object_count": 32,
+  "triangles_blockout": 16866,
+  "materials": [
+    "MAT_Blockout_Body",
+    "MAT_Blockout_Ground",
+    "MAT_Blockout_Scale"
+  ],
+  "previews": [
+    "C:\\Projets\\AchillesUnity\\previews\\001_proportions_front.png",
+    "C:\\Projets\\AchillesUnity\\previews\\001_proportions_profile.png",
+    "C:\\Projets\\AchillesUnity\\previews\\001_proportions_three_quarter.png"
+  ],
+  "notes": [
+    "Volumes de blocage uniquement.",
+    "Topologie, visage et articulations non définitifs."
+  ]
+}

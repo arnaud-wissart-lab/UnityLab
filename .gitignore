@@ -427,3 +427,25 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# AchillesUnity — références protégées réservées au travail local.
+source/references_private/
+
+# Sauvegardes automatiques de Blender.
+*.blend1
+*.blend2
+
+# État transitoire du pont Blender.
+tools/bridge_commands/*.done
+tools/bridge_commands/*.failed
+
+# Dossiers générés par le projet de validation Unity.
+unity-validation/Library/
+unity-validation/Logs/
+unity-validation/Obj/
+unity-validation/Temp/
+unity-validation/UserSettings/
+
+# Les rapports JSON du dossier racine logs sont des livrables de validation.
+!logs/
+!logs/*.json

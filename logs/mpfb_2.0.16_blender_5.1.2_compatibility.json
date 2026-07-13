@@ -1,0 +1,24 @@
+{
+  "status": "compatible",
+  "checked_at_utc": "2026-07-13T06:20:34.677570+00:00",
+  "blender_version": "5.1.2",
+  "mpfb_version": "2.0.16",
+  "mpfb_build": "20260613",
+  "installed_module": "bl_ext.user_default.mpfb.services.humanservice",
+  "created_object": "MPFB_Compatibility_Male_Base",
+  "vertices": 19158,
+  "edges": 37364,
+  "faces": 18486,
+  "quads": 18486,
+  "triangles": 0,
+  "ngons": 0,
+  "triangles_after_triangulation": 36972,
+  "dimensions_m": {
+    "x": 0.9823617935180664,
+    "y": 0.3979056179523468,
+    "z": 1.6371829509735107
+  },
+  "shape_keys": 3,
+  "external_asset_packs_installed_for_test": [],
+  "online_access_enabled": false
+}
